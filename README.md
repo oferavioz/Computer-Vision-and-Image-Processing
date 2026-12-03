@@ -1,2 +1,34 @@
-# Computer-Vision-and-Image-Processing
-Academic projects and implementations in computer vision, digital image processing, image transformations, and computer vision algorithms.
+# Computer Vision & Image Processing
+
+A collection of academic projects and practical implementations
+in Computer Vision and Digital Image Processing, developed
+throughout my B.Sc. in Computer Engineering at
+Ruppin Academic Center.
+
+## Projects
+
+### [Image Processing Fundamentals](./Image-Processing-Fundamentals)
+
+- RGB to grayscale conversion
+- Image downsampling and spatial resolution
+- Intensity transformations and contrast enhancement
+- Histogram analysis
+- Dynamic range compression and restoration
+- Geometric transformations and image rotation
+- Image alignment using MSE
+- Multi-resolution search and Brent's optimization
+
+## Technologies
+
+Python | NumPy | Matplotlib | Pillow | SciPy |
+ipywidgets | Jupyter Notebook
+
+## About
+
+This repository is continuously updated with new projects
+and implementations as part of my specialization in
+Artificial Intelligence.
+
+## Author
+
+Ofer Avioz | Computer Engineering Student
