@@ -4,6 +4,13 @@ An academic project exploring fundamental digital image processing
 techniques, interactive image transformations, geometric mapping,
 image alignment, and computational optimization.
 
+## Download Project
+
+[Download Complete Project (ZIP)](https://github.com/oferavioz/Computer-Vision-and-Image-Processing/releases/download/image-processing-fundamentals-v1.0/Image-Processing-Fundamentals.zip)
+
+Includes all three Jupyter Notebooks, input images,
+project documentation, and presentation.
+
 ## Part A – Grayscale Conversion and Downsampling
 
 - RGB to grayscale conversion
