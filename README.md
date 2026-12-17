@@ -18,10 +18,21 @@ Ruppin Academic Center.
 - Image alignment using MSE
 - Multi-resolution search and Brent's optimization
 
+### [Image Analysis & Compression](./Image-Analysis-and-Compression)
+
+- Template matching using SSD, CC, and NCC
+- Robustness to noise and intensity variations
+- Computational optimization and runtime benchmarking
+- Manual convolution implementation
+- Sobel, Laplacian, and Canny edge detection
+- Huffman coding and differential coding
+- Lossless image reconstruction
+- Compression performance analysis
+
 ## Technologies
 
-Python | NumPy | Matplotlib | Pillow | SciPy |
-ipywidgets | Jupyter Notebook
+Python | NumPy | OpenCV | Matplotlib | Pillow | SciPy |
+dahuffman | ipywidgets | Jupyter Notebook
 
 ## About
 
