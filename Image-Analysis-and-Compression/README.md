@@ -173,6 +173,11 @@ reconstruction for both test images.
 Python | NumPy | OpenCV | Matplotlib | dahuffman |
 Jupyter Notebook
 
+## Project Presentations
+
+- [Image Analysis & Compression – Full Presentation](./Image_Analysis_Presentation.pdf)
+- [Lossless Image Compression – Detailed Presentation](./Lossless_Image_Compression_Part_C_Presentation.pdf)
+
 ## Author
 
 Ofer Avioz | Computer Engineering Student
