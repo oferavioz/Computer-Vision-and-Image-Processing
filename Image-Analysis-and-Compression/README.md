@@ -178,6 +178,13 @@ Jupyter Notebook
 - [Image Analysis & Compression – Full Presentation](./Image_Analysis_Presentation.pdf)
 - [Lossless Image Compression – Detailed Presentation](./Lossless_Image_Compression_Part_C_Presentation.pdf)
 
+## Download Complete Project
+
+The complete project includes all three Jupyter
+Notebooks, input images, presentations, and documentation.
+
+[Download Complete Project (ZIP)](https://github.com/oferavioz/Computer-Vision-and-Image-Processing/releases/download/image-analysis-and-compression-v1.0/Image-Analysis-and-Compression.zip)
+
 ## Author
 
 Ofer Avioz | Computer Engineering Student
